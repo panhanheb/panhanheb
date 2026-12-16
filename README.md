@@ -60,6 +60,84 @@ backend integration.
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=NhebPanha&theme=tokyo-night&hide_border=true&area=true" />
 </p>
 
+## 📂 Workflow & Folder Structure Animations
+
+Interactive project architecture and workflow visualizations built with Nuxt 4, Vue 3, Vue Flow, GSAP, and TypeScript.
+
+### ✨ Features
+
+- Animated folder and file structures
+- Interactive architecture diagrams
+- Live data flow visualization
+- Step-by-step workflow playback
+- Play, pause, and restart controls
+- Expandable directory trees
+- Light and dark mode support
+- Responsive layouts
+- Reduced-motion accessibility
+- SSR-safe implementation
+
+### 🛠️ Technology Stack
+
+![Nuxt](https://img.shields.io/badge/Nuxt_4-00DC82?style=for-the-badge&logo=nuxt&logoColor=white)
+![Vue](https://img.shields.io/badge/Vue_3-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+### 🔄 Architecture Workflow
+
+```mermaid
+flowchart TD
+    A["📁 Project Structure"] e1@--> B["📄 Workflow Schema"]
+    B e2@--> C["🔍 Data Validation"]
+    C e3@--> D["🎨 Vue Flow Canvas"]
+    D e4@--> E["⚡ Animation Engine"]
+    E e5@--> F["🎮 Playback Controls"]
+    F e6@--> G["🖥️ Interactive Visualization"]
+    C e7@--> H["🌳 Folder Tree View"]
+    H e8@--> G
+
+    classDef animate stroke-dasharray: 8\,5,animate:true,animation:fast;
+    class e1,e2,e3,e4,e5,e6,e7,e8 animate;
+```
+
+### 📁 Folder Structure
+
+```text
+app/
+├── components/
+│   └── workflow/
+│       ├── WorkflowCanvas.vue
+│       ├── WorkflowFolderNode.vue
+│       └── WorkflowTreeView.vue
+shared/
+└── workflowSchema.ts
+tests/
+└── workflowSchema.test.ts
+```
+
+### 🎬 Animation Preview
+
+<p align="center">
+  <img src="./assets/workflow-preview.gif"
+       alt="Live workflow animation"
+       width="100%" />
+</p>
+
+### 🚀 Live Demo
+
+[Explore Interactive Portfolio](https://nhebpanha.cyou)
+
+### ♿ Accessibility
+
+- Keyboard-accessible navigation
+- Reduced-motion support
+- Static workflow fallback
+- Accessible folder tree
+- Mobile-friendly controls
+
+
 ---
 
 <p align="center">
