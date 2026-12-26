@@ -1,0 +1,60 @@
+name: Update follower avatars
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-follower-avatars
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Refresh follower avatars
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          export FOLLOWER_AVATARS="$(gh api --paginate 'users/panhanheb/followers?per_page=100' --jq '.[] | "<a href=\"https://github.com/\(.login)\" title=\"@\(.login)\"><img src=\"\(.avatar_url)&amp;s=96\" width=\"48\" height=\"48\" alt=\"@\(.login)\" /></a>"')"
+          python - <<'PY'
+          import os
+          from pathlib import Path
+
+          readme = Path("README.md")
+          content = readme.read_text()
+          start = "<!-- follower-avatars:start -->"
+          end = "<!-- follower-avatars:end -->"
+
+          if content.count(start) != 1 or content.count(end) != 1:
+              raise SystemExit("README follower avatar markers must each appear exactly once")
+
+          start_index = content.index(start)
+          end_index = content.index(end)
+          if start_index >= end_index:
+              raise SystemExit("README follower avatar markers are out of order")
+
+          section = (
+              f"{start}\n<p align=\"center\">\n"
+              f"{os.environ['FOLLOWER_AVATARS']}\n"
+              f"</p>\n{end}"
+          )
+          updated = content[:start_index] + section + content[end_index + len(end):]
+          if updated != content:
+              readme.write_text(updated)
+          PY
+
+          if ! git diff --quiet -- README.md; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "Update follower avatars"
+            git push
+          fi

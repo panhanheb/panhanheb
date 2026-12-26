@@ -104,8 +104,10 @@ Explore Interactive Portfolio
   <a href="https://github.com/Seyha121996" title="@Seyha121996"><img src="https://avatars.githubusercontent.com/u/67415032?v=4&amp;s=96" width="48" height="48" alt="@Seyha121996" /></a>
   <a href="https://github.com/Sopheak-HUN" title="@Sopheak-HUN"><img src="https://avatars.githubusercontent.com/u/111502203?v=4&amp;s=96" width="48" height="48" alt="@Sopheak-HUN" /></a>
   <a href="https://github.com/MOMPANHA1" title="@MOMPANHA1"><img src="https://avatars.githubusercontent.com/u/156067711?v=4&amp;s=96" width="48" height="48" alt="@MOMPANHA1" /></a>
+  <a href="https://github.com/MrVannet" title="@MrVannet"><img src="https://avatars.githubusercontent.com/u/162244978?v=4&amp;s=96" width="48" height="48" alt="@MrVannet" /></a>
 </p>
-<!-- follower-avatars:end --><p align="center">
+<!-- follower-avatars:end -->
+<p align="center">
   <i>Build with purpose. Design for maintainability. Improve continuously.</i>
 </p><p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0891B2&height=100&section=footer" />
