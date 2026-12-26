@@ -34,6 +34,11 @@ Technology Stack
 - Flutter Packages — Exploring reusable mobile development utilities.
 GitHub Analytics
 <p align="center">
+  <a href="https://github.com/panhanheb?tab=followers">
+    <img src="https://img.shields.io/github/followers/panhanheb?style=for-the-badge&logo=github&logoColor=white&label=GitHub%20Followers&labelColor=0F172A&color=0891B2" alt="GitHub followers" />
+  </a>
+</p>
+<p align="center">
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=panhanheb&show_icons=true&theme=tokyonight&hide_border=true" />
   <img width="48%" src="https://streak-stats.demolab.com?user=panhanheb&theme=tokyonight&hide_border=true" />
 </p><p align="center">
