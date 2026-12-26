@@ -105,6 +105,11 @@ Explore Interactive Portfolio
 - Mobile-friendly controls
 <p align="center">
   <i>Build with purpose. Design for maintainability. Improve continuously.</i>
+</p>
+<p align="center">
+  <a href="https://github.com/panhanheb?tab=followers">
+    <img src="https://img.shields.io/github/followers/panhanheb?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;label=Followers&amp;labelColor=0F172A&amp;color=0891B2" alt="GitHub followers" />
+  </a>
 </p><p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0891B2&height=100&section=footer" />
 </p>
