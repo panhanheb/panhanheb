@@ -1,71 +1,48 @@
-
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0891B2&height=220&section=header&text=Nheb%20Panha&fontSize=48&fontColor=FFFFFF&desc=Flutter%20Developer%20%7C%20Mobile%20Engineering&descSize=18&descAlignY=70" />
-</p>
-
-<p align="center">
+</p><p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1500&color=0891B2&center=true&vCenter=true&width=600&lines=Flutter+%26+Dart+Developer;Clean+Architecture+%26+State+Management;Supabase+%26+Firebase+Integration" />
-</p>
-
-<p align="center">
+</p><p align="center">
   <a href="https://nhebpanha.cyou">
     <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
-  <a href="https://github.com/NhebPanha">
+  <a href="https://github.com/panhanheb">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://github.com/panhanheb?tab=followers">
+    <img src="https://img.shields.io/github/followers/panhanheb?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;label=Followers&amp;labelColor=0F172A&amp;color=0891B2" alt="panhanheb’s GitHub followers" />
   </a>
   <a href="mailto:nhebpanha78@gmail.com">
     <img src="https://img.shields.io/badge/Email-0891B2?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-</p>
-
-## About Me
-
+</p>About Me
 Flutter developer from Cambodia 🇰🇭, focused on building scalable,
 maintainable mobile applications with thoughtful UI/UX and reliable
 backend integration.
-
-| Expertise | Technologies |
-| --- | --- |
-| Mobile | Flutter, Dart |
-| Architecture | Clean Architecture, MVVM, Repository Pattern |
-| State Management | BLoC, Cubit, Riverpod, Provider |
-| Backend | Supabase, Firebase, REST APIs |
-| Database | PostgreSQL, MySQL |
-
-## Technology Stack
-
+Expertise	Technologies
+Mobile	Flutter, Dart
+Architecture	Clean Architecture, MVVM, Repository Pattern
+State Management	BLoC, Cubit, Riverpod, Provider
+Backend	Supabase, Firebase, REST APIs
+Database	PostgreSQL, MySQL
+Technology Stack
 <p align="center">
   <img src="https://skillicons.dev/icons?i=flutter,dart,supabase,firebase,postgres,mysql,java,spring,vue,figma,git,github,vscode,postman&perline=7" />
-</p>
-
-## Projects & Open Source
-
-- [Developer Portfolio](https://nhebpanha.cyou) — Projects and technical resources.
-- [Agent Skills](https://nhebpanha.cyou/skills) — Skills for AI coding agents.
+</p>Projects & Open Source
+- Developer Portfolio — Projects and technical resources.
+- Agent Skills — Skills for AI coding agents.
 - Flutter Packages — Exploring reusable mobile development utilities.
-
-## GitHub Analytics
-
+GitHub Analytics
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=NhebPanha&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="48%" src="https://streak-stats.demolab.com?user=NhebPanha&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NhebPanha&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=NhebPanha&theme=tokyo-night&hide_border=true&area=true" />
-</p>
-
-## 📂 Workflow & Folder Structure Animations
-
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=panhanheb&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img width="48%" src="https://streak-stats.demolab.com?user=panhanheb&theme=tokyonight&hide_border=true" />
+</p><p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=panhanheb&layout=compact&theme=tokyonight&hide_border=true" />
+</p><p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=panhanheb&theme=tokyo-night&hide_border=true&area=true" />
+</p>📂 Workflow & Folder Structure Animations
 Interactive project architecture and workflow visualizations built with Nuxt 4, Vue 3, Vue Flow, GSAP, and TypeScript.
-
-### ✨ Features
-
+✨ Features
 - Animated folder and file structures
 - Interactive architecture diagrams
 - Live data flow visualization
@@ -76,17 +53,13 @@ Interactive project architecture and workflow visualizations built with Nuxt 4, 
 - Responsive layouts
 - Reduced-motion accessibility
 - SSR-safe implementation
+🛠️ Technology Stack
 
-### 🛠️ Technology Stack
 
-![Nuxt](https://img.shields.io/badge/Nuxt_4-00DC82?style=for-the-badge&logo=nuxt&logoColor=white)
-![Vue](https://img.shields.io/badge/Vue_3-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-### 🔄 Architecture Workflow
 
+
+🔄 Architecture Workflow
 ```mermaid
 flowchart TD
     A["📁 Project Structure"] e1@--> B["📄 Workflow Schema"]
@@ -101,10 +74,7 @@ flowchart TD
     classDef animate stroke-dasharray: 8\,5,animate:true,animation:fast;
     class e1,e2,e3,e4,e5,e6,e7,e8 animate;
 ```
-
-### 📁 Folder Structure
-
-```text
+📁 Folder Structure
 app/
 ├── components/
 │   └── workflow/
@@ -115,35 +85,21 @@ shared/
 └── workflowSchema.ts
 tests/
 └── workflowSchema.test.ts
-```
-
-### 🎬 Animation Preview
-
+🎬 Animation Preview
 <p align="center">
   <img src="./assets/workflow-preview.gif"
        alt="Live workflow animation"
        width="100%" />
-</p>
-
-### 🚀 Live Demo
-
-[Explore Interactive Portfolio](https://nhebpanha.cyou)
-
-### ♿ Accessibility
-
+</p>🚀 Live Demo
+Explore Interactive Portfolio
+♿ Accessibility
 - Keyboard-accessible navigation
 - Reduced-motion support
 - Static workflow fallback
 - Accessible folder tree
 - Mobile-friendly controls
-
-
----
-
 <p align="center">
   <i>Build with purpose. Design for maintainability. Improve continuously.</i>
-</p>
-
-<p align="center">
+</p><p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0891B2&height=100&section=footer" />
 </p>
