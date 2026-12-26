@@ -9,9 +9,6 @@
   <a href="https://github.com/panhanheb">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://github.com/panhanheb?tab=followers">
-    <img src="https://img.shields.io/github/followers/panhanheb?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;label=Followers&amp;labelColor=0F172A&amp;color=0891B2" alt="panhanheb’s GitHub followers" />
-  </a>
   <a href="mailto:nhebpanha78@gmail.com">
     <img src="https://img.shields.io/badge/Email-0891B2?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
@@ -33,11 +30,6 @@ Technology Stack
 - Agent Skills — Skills for AI coding agents.
 - Flutter Packages — Exploring reusable mobile development utilities.
 GitHub Analytics
-<p align="center">
-  <a href="https://github.com/panhanheb?tab=followers">
-    <img src="https://img.shields.io/github/followers/panhanheb?style=for-the-badge&logo=github&logoColor=white&label=GitHub%20Followers&labelColor=0F172A&color=0891B2" alt="GitHub followers" />
-  </a>
-</p>
 <p align="center">
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=panhanheb&show_icons=true&theme=tokyonight&hide_border=true" />
   <img width="48%" src="https://streak-stats.demolab.com?user=panhanheb&theme=tokyonight&hide_border=true" />
@@ -104,12 +96,17 @@ Explore Interactive Portfolio
 - Accessible folder tree
 - Mobile-friendly controls
 <p align="center">
-  <i>Build with purpose. Design for maintainability. Improve continuously.</i>
-</p>
-<p align="center">
   <a href="https://github.com/panhanheb?tab=followers">
-    <img src="https://img.shields.io/github/followers/panhanheb?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;label=Followers&amp;labelColor=0F172A&amp;color=0891B2" alt="GitHub followers" />
+    <img src="https://img.shields.io/github/followers/panhanheb?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;label=Followers&amp;labelColor=0F172A&amp;color=0891B2" alt="panhanheb’s GitHub followers" />
   </a>
+</p><!-- follower-avatars:start -->
+<p align="center">
+  <a href="https://github.com/Seyha121996" title="@Seyha121996"><img src="https://avatars.githubusercontent.com/u/67415032?v=4&amp;s=96" width="48" height="48" alt="@Seyha121996" /></a>
+  <a href="https://github.com/Sopheak-HUN" title="@Sopheak-HUN"><img src="https://avatars.githubusercontent.com/u/111502203?v=4&amp;s=96" width="48" height="48" alt="@Sopheak-HUN" /></a>
+  <a href="https://github.com/MOMPANHA1" title="@MOMPANHA1"><img src="https://avatars.githubusercontent.com/u/156067711?v=4&amp;s=96" width="48" height="48" alt="@MOMPANHA1" /></a>
+</p>
+<!-- follower-avatars:end --><p align="center">
+  <i>Build with purpose. Design for maintainability. Improve continuously.</i>
 </p><p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0891B2&height=100&section=footer" />
 </p>
