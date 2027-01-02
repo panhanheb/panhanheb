@@ -1,71 +1,36 @@
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0891B2&height=220&section=header&text=Nheb%20Panha&fontSize=48&fontColor=FFFFFF&desc=Flutter%20Developer%20%7C%20Mobile%20Engineering&descSize=18&descAlignY=70" />
-</p>
+# 🤖 Hi, I’m NHEB PANHA
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1500&color=0891B2&center=true&vCenter=true&width=600&lines=Flutter+%26+Dart+Developer;Clean+Architecture+%26+State+Management;Supabase+%26+Firebase+Integration" />
-</p>
+<a href="https://topcontributor.dev/users/panhanheb">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://topcontributor.dev/users/panhanheb/cards/cyberpunk.svg?theme=dark">
+    <img alt="@panhanheb on TopContributor: ranks, contributions, streak and achievements in a cyberpunk style" src="https://topcontributor.dev/users/panhanheb/cards/cyberpunk.svg?theme=light">
+  </picture>
+</a>
 
-<p align="center">
-  <a href="https://nhebpanha.cyou">
-    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="https://github.com/panhanheb">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="mailto:nhebpanha78@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0891B2?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+## 🧬 `about_me`
 
-## About Me
+Building scalable, maintainable, and beautiful mobile applications with Flutter, Dart, and modern backend technologies.
 
-Flutter developer from Cambodia 🇰🇭, focused on building scalable,
-maintainable mobile applications with thoughtful UI/UX and reliable
-backend integration.
+- Works at TURBOTECH
+- Based in Phnom Penh
+- On GitHub since December 2024
+- Languages: C++, Vue, Dart, TypeScript
 
-## Expertise
+## 🏆 `achievements`
 
-| Technologies | Expertise |
-|---|---|
-| Mobile | Flutter, Dart |
-| Architecture | Clean Architecture, MVVM, Repository Pattern |
-| State Management | BLoC, Cubit, Riverpod, Provider |
-| Backend | Supabase, Firebase, REST APIs |
-| Database | PostgreSQL, MySQL |
+- ⭐ **Early member**: Here from the start
+- ⭐ **Claimed profile**: Claimed with GitHub
 
-## Technology Stack
+## 💾 `top_repositories`
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,supabase,firebase,postgres,mysql,java,spring,vue,figma,git,github,vscode,postman&perline=7" />
-</p>
+- [**Learn-CPP**](https://github.com/panhanheb/Learn-CPP) · ★ 1 · C++
+- [**ui-web-testing**](https://github.com/panhanheb/ui-web-testing) · ★ 1 · Vue
+- [**package_scan**](https://github.com/panhanheb/package_scan) · ★ 1 · Dart
+- [**myskill**](https://github.com/panhanheb/myskill) · ★ 1 · TypeScript
 
-## Projects & Open Source
+## 📡 `contact`
 
-- Developer Portfolio — Projects and technical resources.
-- Agent Skills — Skills for AI coding agents.
-- Flutter Packages — Exploring reusable mobile development utilities.
-
-## GitHub Analytics
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=panhanheb&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="48%" src="https://streak-stats.demolab.com?user=panhanheb&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=panhanheb&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=panhanheb&theme=tokyo-night&hide_border=true&area=true" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/panhanheb?tab=followers">
-    <img src="https://img.shields.io/github/followers/panhanheb?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;label=Followers&amp;labelColor=0F172A&amp;color=0891B2" alt="panhanheb’s GitHub followers" />
-  </a>
-</p>
+[GitHub](https://github.com/panhanheb) · [nhebpanha.cyou](https://nhebpanha.cyou/) · [Facebook](https://www.facebook.com/nhebpanha.tk/) · [LinkedIn](https://linkedin.com/in/nheb-panha-8a7283326) · [t.me/panhanheb](https://t.me/panhanheb)
 
 <!-- follower-avatars:start -->
 <p align="center">
